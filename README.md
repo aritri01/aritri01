@@ -15,7 +15,7 @@
 
 <br>
 
-<a href="https://aritri9.vercel.app">
+<a href="https://folio26-one.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Live-black?style=for-the-badge&logo=vercel"/>
 </a>
 
